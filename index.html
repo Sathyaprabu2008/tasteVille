@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TasteVille - Online Menu &amp; Customer Feedback</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>TasteVille</h1>
+        <p>Fresh Flavors, Authentic Recipes, Unforgettable Dining</p>
+    </header>
+
+    <main class="container">
+        <!-- Menu Section using HTML <table> -->
+        <section class="menu-section">
+            <h2>Our Food Menu</h2>
+            <table id="menu-table">
+                <thead>
+                    <tr>
+                        <th>Item Name</th>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Price (₹)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Margherita Wood-Fired Pizza</td>
+                        <td>Main Course</td>
+                        <td>Classic thin-crust pizza topped with fresh mozzarella, basil, and tomato sauce</td>
+                        <td>349</td>
+                    </tr>
+                    <tr>
+                        <td>Paneer Tikka Platter</td>
+                        <td>Starter</td>
+                        <td>Char-grilled cottage cheese cubes marinated in spiced yogurt with mint chutney</td>
+                        <td>249</td>
+                    </tr>
+                    <tr>
+                        <td>Creamy Mushroom Alfredo</td>
+                        <td>Main Course</td>
+                        <td>Fettuccine pasta tossed in rich garlic-parmesan cream sauce with sautéed mushrooms</td>
+                        <td>319</td>
+                    </tr>
+                    <tr>
+                        <td>Crispy Masala Fries</td>
+                        <td>Starter</td>
+                        <td>Golden hand-cut fries dusted with house peri-peri seasoning</td>
+                        <td>149</td>
+                    </tr>
+                    <tr>
+                        <td>Belgian Chocolate Lava Cake</td>
+                        <td>Dessert</td>
+                        <td>Warm dark chocolate cake with a molten fudge center and vanilla bean ice cream</td>
+                        <td>199</td>
+                    </tr>
+                    <tr>
+                        <td>Fresh Lime Mint Cooler</td>
+                        <td>Beverage</td>
+                        <td>Chilled sparkling refresher infused with garden mint and zesty lime</td>
+                        <td>119</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <!-- Customer Feedback Section -->
+        <section class="feedback-section">
+            <h2>Customer Feedback</h2>
+            <form id="feedback-form" novalidate>
+                <div class="form-group">
+                    <label for="customer-name">Full Name *</label>
+                    <input type="text" id="customer-name" placeholder="Enter your name">
+                    <small class="error-msg" id="name-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="customer-email">Email Address *</label>
+                    <input type="email" id="customer-email" placeholder="Enter your email">
+                    <small class="error-msg" id="email-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="rating">Rating *</label>
+                    <select id="rating">
+                        <option value="">-- Select a Rating --</option>
+                        <option value="5">5 - Excellent</option>
+                        <option value="4">4 - Very Good</option>
+                        <option value="3">3 - Good</option>
+                        <option value="2">2 - Fair</option>
+                        <option value="1">1 - Poor</option>
+                    </select>
+                    <small class="error-msg" id="rating-error"></small>
+                </div>
+
+                <div class="form-group">
+                    <label for="comments">Your Feedback *</label>
+                    <textarea id="comments" rows="4" placeholder="Tell us about your dining experience..."></textarea>
+                    <small class="error-msg" id="comments-error"></small>
+                </div>
+
+                <button type="submit">Submit Feedback</button>
+            </form>
+
+            <!-- Container where submitted feedback appears via DOM -->
+            <div id="feedback-display" class="feedback-display">
+                <h3>Recent Customer Reviews</h3>
+                <p id="no-feedback-msg">No feedback submitted yet. Be the first to review!</p>
+                <div id="feedback-list"></div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 TasteVille Restaurant. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
